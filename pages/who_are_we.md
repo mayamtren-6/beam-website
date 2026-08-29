@@ -5,23 +5,22 @@ description: Get to know the mentors
 nav-menu: true
 ---
 
-### Here's our board for the 2022-2023 school year:
+### Here's our board for the 2026-2027 school year:
 
-- **President:** Karine Kim (Physiological Science & Anthropology)
-- **Internal Vice President:** Hannah Huie (Chemical Engineering)
-- **External Vice President:** Masooma Hasnain (Geophysics)
-- **Treasurer:** Maya Chatrathi (Electrical Engineering)
-- **Supplies Manager:** Justin Dong (Material Science and Engineering)
-- **Curriculum Director:** Nicole Elbaz-Deckel (Cognitive Science)
-- **Curriculum Committee:** Samantha Tinney (Mechanical Engineering)
-- **Curriculum Committee:** Courtney Lok (Biochemistry)
+- **President:** Jeremy Gingras (Molecular, Cellular, and Developmental Biology)
+- **Internal Vice President:** Maya Trengove (Molecular, Cellular, and Developmental Biology)
+- **External Vice President:** Harry Li (Pyschobiology)
+- **Treasurer:** Aiden Rivas (Math and Econ)
+- **Supplies Manager:** Maddie Cheung (Civil Engineering)
+- **Curriculum Director:** Keira Hundhausen (BioEngineering)
+- **Curriculum Committee:** TBD!
+- **Curriculum Committee:** TDB!
 <!-- - **Curriculum Committee:**  -->
-- **Secretary:** Rowena Rahman (MCDB)
+- **Secretary:** Soren Stephenson (Chemistry)
 <!-- - **Digital Media and Graphics Director:**  -->
-- **Social Chair:** Keena Patel (Biology)
-- **Web Master:** Sudarshan Seshadri (Electrical Engineering)
-- **Advisor:** Kara Levy (Materials Science & Engineering)
-- **Advisor:** Joy Lee (Psychobiology)
+- **Social Chair:** Lilit Sahakyan (MIMG)
+- **Media Director:** Maya Trengove (Molecular, Cellular, and Developmental Biology)
+
 
 <!-- # Mentors
 
